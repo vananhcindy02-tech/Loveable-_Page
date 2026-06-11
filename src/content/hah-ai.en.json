@@ -1,0 +1,428 @@
+{
+  "brand": "hah.ai",
+  "meta": {
+    "title": "hah.ai - AI Operating Infrastructure for Vietnamese SMEs",
+    "language": "en"
+  },
+  "navigation": {
+    "logo_text": "hah.ai",
+    "links": [
+      { "label": "Products", "href": "#products" },
+      { "label": "Architecture", "href": "#architecture" },
+      { "label": "Pricing", "href": "#pricing" },
+      { "label": "Customers", "href": "#customers" },
+      { "label": "FAQ", "href": "#faq" }
+    ],
+    "cta": [
+      { "label": "Sign in", "href": "#" },
+      { "label": "Start free trial", "href": "#" }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Made for Vietnamese SMEs",
+    "headline": "AI Operating Infrastructure for Vietnamese Businesses",
+    "description": "From omni-channel inbox to AI Voice Agent — five AI layers that help Vietnamese SMEs sell faster, retain customers longer, and make smarter decisions.",
+    "actions": [
+      { "label": "Start 14-day free trial", "href": "#" },
+      { "label": "Watch demo", "href": "#" }
+    ],
+    "stats": [
+      { "value": " ", "label": "SMEs using hah.ai" },
+      { "value": "3x", "label": "Higher close rate" },
+      { "value": "70%", "label": "Less handling time" }
+    ],
+    "dashboard_preview": {
+      "title": "hah.ai Dashboard",
+      "metrics": [
+        { "value": "128", "label": "New messages", "change": "24% today" },
+        { "value": "84", "label": "Hot leads", "change": "31% this week" },
+        { "value": "67%", "label": "Close rate", "change": "vs 45%" },
+        { "value": "1.2B", "label": "Monthly revenue", "change": "18% vs last mo." }
+      ],
+      "chat_example": [
+        "I'd like to order 500 shirts — do you offer wholesale pricing?",
+        "AI suggests: Send wholesale quote + 10% loyalty voucher"
+      ],
+      "product_pills": ["Omni Inbox", "AI Sales", "BI Dashboard", "AI Marketing", "AI Voice"]
+    }
+  },
+  "trust_bar": {
+    "label": "Trusted by:",
+    "logos": ["FAHASA", "GreenFarm", "MoMo Shop", "VinShop", "BeautyViet", "TechZone"]
+  },
+  "problems": {
+    "eyebrow": "Solutions",
+    "title": "What Hahlex delivers for Vietnamese SMEs",
+    "description": "A complete AI operating layer — purpose-built for Vietnam's consumer behavior, communication channels, and sales workflows.",
+    "items": [
+      {
+        "title": "Unify every communication channel",
+        "description": "Bring every customer touchpoint — Zalo OA, Facebook, TikTok, Website — into a single operating platform. Eliminate data silos and accelerate response times."
+      },
+      {
+        "title": "Turn data into decisions",
+        "description": "Real-time customer behavior analytics surface actionable insights so your team can decide faster and with confidence."
+      },
+      {
+        "title": "Automate lead nurturing at scale",
+        "description": "Trigger personalized care and follow-up flows based on customer behavior, intent, and conversion stage — fully automated."
+      },
+      {
+        "title": "Scale telesales with AI",
+        "description": "Replace human-only telesales with a native Vietnamese AI Voice Agent that handles outbound calls at scale, consistently and cost-effectively."
+      },
+      {
+        "title": "Personalize marketing by behavior",
+        "description": "Automatically segment customers with RFM and launch personalized campaigns for each cohort — higher engagement, smarter spend."
+      },
+      {
+        "title": "AI infrastructure built for Vietnam",
+        "description": "A native operating platform that understands local consumer behavior and SME workflows. Zalo OA integration, natural Vietnamese, live in 1–2 days, no engineering team required."
+      }
+    ]
+  },
+  "product_layers": [
+    {
+      "layer": 1,
+      "tag": "Wedge · Acquisition",
+      "name": "AI Omni-channel Inbox",
+      "pitch": "\"Every sales channel in a single inbox — auto-routed so no customer slips through.\"",
+      "description": "Centralize every message from Zalo, Facebook Messenger, TikTok Shop, Website, and WhatsApp in one platform. AI classifies, prioritizes, and routes conversations to the right rep automatically.",
+      "features": [
+        "Unified inbox across Zalo OA, Facebook, TikTok, Web",
+        "AI lead classification: Hot / Warm / Cold",
+        "Auto-routing by rep, product, and region",
+        "Context-aware smart reply templates",
+        "Alerts when a message waits over 5 minutes",
+        "WhatsApp integration (roadmap Q3 2026)"
+      ],
+      "visual": {
+        "title": "Unified Inbox - Today",
+        "text_items": [
+          "Unified Inbox - Today",
+          "128 new messages",
+          "47", "Zalo OA",
+          "38", "Facebook",
+          "29", "TikTok",
+          "14", "Website",
+          "WhatsApp",
+          "2.4s", "Avg reply",
+          "Nguyen Thi Lan · Zalo",
+          "I'd like to order a wedding ao dai, around what price...",
+          "HOT",
+          "Tran Minh Duc · Facebook",
+          "Do you ship to Hanoi? I need it urgently...",
+          "NEW",
+          "Le Hoang Anh · TikTok",
+          "How much for a wholesale order of 100?"
+        ]
+      }
+    },
+    {
+      "layer": 2,
+      "tag": "Retention · AI Sales",
+      "name": "AI Sales Assistant",
+      "pitch": "\"An AI that knows your customers better than your top sales rep — and works 24/7.\"",
+      "description": "AI summarizes customer history, suggests on-brand replies, auto-generates quotes, and schedules follow-ups. Reps focus on closing deals, not data entry.",
+      "features": [
+        "One-click AI customer profile summary",
+        "Context-aware reply suggestions based on purchase history",
+        "Auto-generated quotes from your catalog",
+        "Automatic follow-up scheduling across the pipeline",
+        "Lead scoring with close-probability predictions",
+        "Built-in lightweight CRM, no extra software needed"
+      ],
+      "visual": {
+        "title": "AI Sales Assistant",
+        "text_items": [
+          "AI Sales Assistant",
+          "Analyzing customer...",
+          "NL",
+          "Nguyen Thi Lan",
+          "Returning customer · 3 orders · 8.4M VND",
+          "Score: 92",
+          "AI notes:",
+          "Customer typically buys end-of-month, prefers pastel tones, price-sensitive. Suggest: send quote with 15% loyalty offer.",
+          "AI suggested reply:",
+          "\"Hi Lan! We're running a loyalty promo — 15% off wedding ao dai. I'll send over a detailed quote right away ✨\"",
+          "Send now",
+          "Edit"
+        ]
+      }
+    },
+    {
+      "layer": 3,
+      "tag": "Intelligence · Strategy",
+      "name": "AI Business Intelligence",
+      "pitch": "\"Vietnamese SMEs finally get an enterprise-grade strategic dashboard — no data analyst required.\"",
+      "description": "A real-time AI dashboard that surfaces business health at a glance: who your VIPs are, what sells by season, which campaigns are profitable — all visualized, no Excel required.",
+      "features": [
+        "Customer analytics: RFM, lifetime value, churn risk",
+        "Buying patterns & seasonality insights",
+        "Campaign performance & ROI analytics",
+        "Product performance & inventory insights",
+        "Industry-level competitor benchmarks",
+        "Daily AI reports delivered to Zalo every morning"
+      ],
+      "visual": {
+        "title": "Business Intelligence Dashboard",
+        "text_items": [
+          "Business Intelligence Dashboard",
+          "Live updates",
+          "2.1B", "May revenue",
+          "18%",
+          "847", "New customers",
+          "34%",
+          "67%", "Repeat rate",
+          "12%",
+          "Top VIP customers (RFM)",
+          "1", "Nguyen Thi Lan", "48.2M",
+          "2", "ABC Company", "35.7M",
+          "3", "Tran Minh Duc", "22.1M",
+          "Today's AI Insight",
+          "The \"Young moms 25–34\" cohort grew 40% in May. Suggest increasing ad spend for this audience."
+        ]
+      }
+    },
+    {
+      "layer": 4,
+      "tag": "Upsell · Growth",
+      "name": "AI Marketing Engine",
+      "pitch": "\"No more guesswork ads — AI builds segments, drafts copy, and optimizes spend for you.\"",
+      "description": "Once the lower layers have collected enough data, the AI Marketing Engine helps you reach the right people, at the right time, with the right message — end-to-end automation.",
+      "features": [
+        "AI segmentation: automatic customer cohorts",
+        "Campaign suggestions based on buying patterns",
+        "AI content generation: captions, scripts, emails",
+        "GEO optimization: target by location",
+        "AI Visibility / GEO SEO for AI search",
+        "Automatic A/B testing and live budget optimization"
+      ],
+      "visual": {
+        "title": "AI Marketing Engine",
+        "text_items": [
+          "AI Marketing Engine",
+          "3 active campaigns",
+          "Campaign: Mom & Baby May",
+          "LIVE",
+          "Segment: 2,847 customers",
+          "CTR: 8.4%",
+          "ROI: 320%",
+          "68% of budget spent",
+          "AI suggested new segment",
+          "\"Men 28–45, Ho Chi Minh City, interested in office wear\" — 1,234 untapped customers",
+          "+ Create campaign for this segment"
+        ]
+      }
+    },
+    {
+      "layer": 5,
+      "tag": "Long-term Moat · Billion-dollar Direction",
+      "name": "AI Voice Agent",
+      "pitch": "\"AI Voice that speaks Vietnamese — every regional accent — replacing call centers at a tenth of the cost, 24/7.\"",
+      "description": "Vietnam has Southeast Asia's strongest telesales culture. hah.ai's AI Voice Agent understands multi-region Vietnamese, integrates with Zalo, and handles thousands of concurrent calls.",
+      "features": [
+        "Natural Vietnamese across Northern, Central, and Southern accents",
+        "Automated telesales: greeting, advising, closing",
+        "Zalo Call integration with Vietnamese phone numbers",
+        "Inbound: answers questions and processes orders 24/7",
+        "Call recording, summarization, and quality analysis",
+        "Clear ROI vs. a traditional call center"
+      ],
+      "visual": {
+        "title": "AI Voice Agent - On a call",
+        "text_items": [
+          "AI Voice Agent - On a call",
+          "LIVE · 00:02:34",
+          "AI Voice \"Southern\"",
+          "calling: Tran Van Binh",
+          "Live transcript",
+          "AI:",
+          "\"Hi Mr. Binh, I'm calling from May Fashion — do you have a moment to chat?\"",
+          "Customer:",
+          "\"Sure, go ahead\"",
+          "\"This week we have 30% off office shirts...\"",
+          "speaking...",
+          "847", "Calls/day",
+          "23%", "Conversion rate",
+          "1/10", "Cost vs. headcount"
+        ]
+      }
+    }
+  ],
+  "architecture": {
+    "title": "5 Layers · 1 AI Operating Ecosystem",
+    "description": "Each layer is independent yet compounding — data from lower layers strengthens AI at every layer above.",
+    "layers": [
+      {
+        "title": "AI Voice Agent",
+        "description": "AI Telesales · Automated Call Center · Multi-region Vietnamese",
+        "tags": ["Vietnamese", "Zalo Call", "Inbound + Outbound", "Long-term Moat"],
+        "moat": "Billion-dollar"
+      },
+      {
+        "title": "AI Marketing Engine",
+        "description": "Segmentation · AI Content · GEO Optimization · Campaign Automation",
+        "tags": ["Upsell Layer", "A/B Testing", "AI Visibility"]
+      },
+      {
+        "title": "Business Intelligence",
+        "description": "Customer Analytics · Buying Patterns · Campaign ROI · AI Insights",
+        "tags": ["Built for VN SMEs", "RFM Analysis", "Daily AI Report"]
+      },
+      {
+        "title": "AI Sales Assistant",
+        "description": "Summarize · Classify · Suggest Reply · Auto Quotation · Follow-up",
+        "tags": ["Retention Layer", "Lead Scoring", "Pipeline CRM"]
+      },
+      {
+        "title": "AI Omni-channel Inbox",
+        "description": "Zalo · Facebook · TikTok · Website · WhatsApp",
+        "tags": ["Wedge", "Unified Inbox", "Auto Classification"]
+      }
+    ]
+  },
+  "metrics": [
+    { "value": " ", "label": "SMEs using hah.ai", "subtext": "Across Vietnam" },
+    { "value": "3x", "label": "Higher close rate", "subtext": "On average after 30 days" },
+    { "value": "70%", "label": "Less handling time", "subtext": "Inbox + sales admin" },
+    { "value": "1/10", "label": "Cost vs. call center", "subtext": "With AI Voice Agent" }
+  ],
+  "testimonials": [
+    {
+      "quote": "\"We used to juggle three different apps for Zalo, Facebook, and our website. Now it's all in one place and AI sorts customers for us — our close rate jumped from 28% to 71% in two months.\"",
+      "author": "Minh Linh",
+      "business": "Online fashion shop · Hanoi"
+    },
+    {
+      "quote": "\"The BI dashboard is exactly what I'd been looking for for years. For the first time I know which customers drive 80% of revenue and which products to push by season. Incredibly valuable.\"",
+      "author": "Trong Hieu",
+    }
+  ],
+  "pricing": [
+    {
+      "plan": "Starter",
+      "price": "2.9M /month",
+      "description": "For small shops starting their sales digitalization journey.",
+      "features": [
+        "AI Omni Inbox (Layer 1)",
+        "3 channels: Zalo + Facebook + Web",
+        "2 sales reps",
+        "500 conversations/month",
+        "Basic AI lead classification",
+        "Weekly reports"
+      ],
+      "is_featured": false
+    },
+    {
+      "plan": "Growth",
+      "price": "7.9M /month",
+      "description": "For SMEs scaling fast with the full AI stack.",
+      "features": [
+        "Layers 1, 2, and 3 in full",
+        "5 channels: Zalo, FB, TikTok, Web, Email",
+        "10 sales reps",
+        "Unlimited conversations",
+        "Full AI Sales Assistant",
+        "BI Dashboard + AI Insights",
+        "Daily AI reports via Zalo",
+        "Free 1-on-1 onboarding"
+      ],
+      "is_featured": true
+    },
+    {
+      "plan": "Enterprise",
+      "price": "Custom",
+      "description": "For organizations that need AI Voice and advanced integrations.",
+      "features": [
+        "All 5 layers in full",
+        "AI Voice Agent (Vietnamese)",
+        "Unlimited seats",
+        "ERP and internal system integrations",
+        "Dedicated Customer Success",
+        "99.9% uptime SLA",
+        "Custom AI training for your workflows",
+        "On-premise deployment"
+      ],
+      "is_featured": false
+    }
+  ],
+  "faq": [
+    {
+      "question": "How is hah.ai different from HubSpot, Salesforce, or other CRMs? ▼",
+      "answer": "HubSpot and Salesforce were built for Western markets — they don't integrate with Zalo, don't truly support Vietnamese, and are expensive. hah.ai is built from the ground up for Vietnamese SMEs: native Zalo OA integration, natural Vietnamese, workflows that match how local teams actually sell, and pricing SMEs can afford."
+    },
+    {
+      "question": "Does the AI Voice Agent really sound natural in Vietnamese? ▼",
+      "answer": "Yes. Our AI Voice Agent is trained on millions of hours of Vietnamese audio and supports three regional accents (Northern, Central, Southern). In real-world tests, over 60% of customers don't realize they're speaking with an AI. You can listen to a live demo on this page."
+    },
+    {
+      "question": "Is Zalo OA integration complex? How long does setup take? ▼",
+      "answer": "Zalo OA integration takes about 15 minutes with our step-by-step guide. Our onboarding team supports you in a free 1-on-1 setup session. End to end — from sign-up to full production — usually takes 1–2 business days."
+    },
+    {
+      "question": "Is my customer data secure? ▼",
+      "answer": "Security is our top priority. All data is encrypted end-to-end and stored on servers in Vietnam, compliant with Decree 13/2023/ND-CP on personal data protection. We never share your data with third parties. Enterprise plans support on-premise deployment."
+    },
+    {
+      "question": "Can I try it before paying? ▼",
+      "answer": "Yes — we offer a 14-day free trial of the full Growth plan, no credit card required. After 14 days you can choose a plan or cancel at no cost."
+    }
+  ],
+  "cta": {
+    "title": "Ready to take your business to the next level?",
+    "description": "Join Vietnamese SMEs using AI to sell better, retain customers longer, and grow faster.",
+    "actions": [
+      { "label": "Start 14-day free trial", "href": "#" },
+      { "label": "Book a 1-on-1 demo", "href": "#" }
+    ],
+    "note": "No credit card · 15-minute setup · Cancel anytime"
+  },
+  "footer": {
+    "description": "AI Operating Infrastructure for Vietnamese SMEs. Sell smarter, retain better, decide faster.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          { "label": "AI Omni Inbox", "href": "#" },
+          { "label": "AI Sales Assistant", "href": "#" },
+          { "label": "BI Dashboard", "href": "#" },
+          { "label": "AI Marketing", "href": "#" },
+          { "label": "AI Voice Agent", "href": "#" }
+        ]
+      },
+      {
+        "title": "Integrations",
+        "links": [
+          { "label": "Zalo OA", "href": "#" },
+          { "label": "Facebook", "href": "#" },
+          { "label": "TikTok Shop", "href": "#" },
+          { "label": "Shopee / Lazada", "href": "#" },
+          { "label": "See all", "href": "#" }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          { "label": "About us", "href": "#" },
+          { "label": "Blog & Case Studies", "href": "#" },
+          { "label": "Careers", "href": "#" },
+          { "label": "Contact", "href": "#" },
+          { "label": "Partners", "href": "#" }
+        ]
+      },
+      {
+        "title": "Support",
+        "links": [
+          { "label": "Documentation", "href": "#" },
+          { "label": "Video tutorials", "href": "#" },
+          { "label": "Zalo Community", "href": "#" },
+          { "label": "Contact support", "href": "#" },
+          { "label": "Status page", "href": "#" }
+        ]
+      }
+    ],
+    "copyright": "© 2026 hah.ai. All rights reserved. Made with love in Vietnam.",
+    "legal_links": ["Terms of Service", "Privacy Policy", "Cookie Policy"]
+  }
+}

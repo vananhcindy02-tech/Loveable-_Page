@@ -1,0 +1,617 @@
+{
+  "brand": "hah.ai",
+  "meta": {
+    "title": "hah.ai - AI Operating Infrastructure for Vietnamese SMEs",
+    "language": "vi"
+  },
+  "navigation": {
+    "logo_text": "hah.ai",
+    "links": [
+      {
+        "label": "Sản phẩm",
+        "href": "#products"
+      },
+      {
+        "label": "Kiến trúc",
+        "href": "#architecture"
+      },
+      {
+        "label": "Bảng giá",
+        "href": "#pricing"
+      },
+      {
+        "label": "Khách hàng",
+        "href": "#customers"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      }
+    ],
+    "cta": [
+      {
+        "label": "Đăng nhập",
+        "href": "#"
+      },
+      {
+        "label": "Dùng thử miễn phí",
+        "href": "#"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Made for Vietnamese SMEs",
+    "headline": "AI Operating Infrastructure cho Doanh Nghiệp Việt",
+    "description": "Từ inbox đa kênh đến AI Voice Agent - 5 lớp công nghệ AI giúp SME Việt Nam bán hàng nhanh hơn, giữ khách tốt hơn và ra quyết định thông minh hơn.",
+    "actions": [
+      {
+        "label": "Bắt đầu miễn phí 14 ngày",
+        "href": "#"
+      },
+      {
+        "label": "Xem demo",
+        "href": "#"
+      }
+    ],
+    "stats": [
+      {
+        "value": " ",
+        "label": "SME đang sử dụng"
+      },
+      {
+        "value": "3x",
+        "label": "Tăng tỷ lệ chốt đơn"
+      },
+      {
+        "value": "70%",
+        "label": "Giảm thời gian xử lý"
+      }
+    ],
+    "dashboard_preview": {
+      "title": "hah.ai Dashboard",
+      "metrics": [
+        {
+          "value": "128",
+          "label": "Tin nhắn mới",
+          "change": "24% hôm nay"
+        },
+        {
+          "value": "84",
+          "label": "Hot leads",
+          "change": "31% tuần này"
+        },
+        {
+          "value": "67%",
+          "label": "Tỷ lệ chốt đơn",
+          "change": "so với 45%"
+        },
+        {
+          "value": "1.2B",
+          "label": "Doanh thu tháng",
+          "change": "18% vs T.trước"
+        }
+      ],
+      "chat_example": [
+        "Mình muốn đặt 500 cái áo, có giảm giá sỉ không ạ?",
+        "AI đề xuất: Gửi báo giá sỉ + voucher ưu đãi 10%"
+      ],
+      "product_pills": [
+        "Omni Inbox",
+        "AI Sales",
+        "BI Dashboard",
+        "AI Marketing",
+        "AI Voice"
+      ]
+    }
+  },
+  "trust_bar": {
+    "label": "Tin dùng bởi:",
+    "logos": [
+      "FAHASA",
+      "GreenFarm",
+      "MoMo Shop",
+      "VinShop",
+      "BeautyViet",
+      "TechZone"
+    ]
+  },
+  "problems": {
+    "eyebrow": "Giải pháp",
+    "title": "Những giải pháp Hahlex mang đến cho doanh nghiệp SMEs tại Việt Nam",
+    "description": "Hạ tầng AI vận hành toàn diện — thiết kế riêng cho hành vi tiêu dùng, kênh giao tiếp và quy trình bán hàng của doanh nghiệp Việt.",
+    "items": [
+      {
+        "title": "Hợp nhất kênh giao tiếp",
+        "description": "Tích hợp toàn bộ điểm chạm khách hàng — Zalo OA, Facebook, TikTok, Website — vào một nền tảng vận hành duy nhất. Loại bỏ phân mảnh dữ liệu và tối ưu tốc độ phản hồi."
+      },
+      {
+        "title": "Chuyển đổi dữ liệu thành quyết định",
+        "description": "Hệ thống phân tích hành vi khách hàng theo thời gian thực, cung cấp insight có thể thực thi ngay để đội ngũ ra quyết định nhanh và chính xác hơn."
+      },
+      {
+        "title": "Tự động hóa nuôi dưỡng lead ở quy mô lớn",
+        "description": "Kích hoạt các luồng chăm sóc và follow-up tự động dựa trên hành vi, nhu cầu và trạng thái của khách hàng trong từng giai đoạn chuyển đổi."
+      },
+      {
+        "title": "Mở rộng năng lực telesales bằng AI",
+        "description": "Thay thế mô hình telesales thuần nhân sự bằng AI Voice Agent tiếng Việt có khả năng xử lý outbound ở quy mô lớn, nhất quán và tiết kiệm chi phí."
+      },
+      {
+        "title": "Cá nhân hóa tiếp thị theo hành vi",
+        "description": "Tự động phân nhóm khách hàng theo mô hình RFM và kích hoạt chiến dịch tiếp thị cá nhân hoá cho từng phân khúc, giúp tăng tương tác và tối ưu ngân sách Marketing."
+      },
+      {
+        "title": "Hạ tầng AI thiết kế riêng cho Việt Nam",
+        "description": "Nền tảng vận hành AI bản địa, am hiểu hành vi tiêu dùng và quy trình SME Việt. Tích hợp Zalo OA, hỗ trợ tiếng Việt tự nhiên, triển khai trong 1–2 ngày, không cần đội ngũ kỹ thuật."
+      }
+    ]
+  },
+  "product_layers": [
+    {
+      "layer": 1,
+      "tag": "Wedge · Acquisition",
+      "name": "AI Omni-channel Inbox",
+      "pitch": "\"Tất cả kênh bán hàng trong một hộp thư - phân loại tự động, không bỏ sót một khách nào.\"",
+      "description": "Tập trung toàn bộ tin nhắn từ Zalo, Facebook Messenger, TikTok Shop, Website và WhatsApp vào một nền tảng duy nhất. AI phân loại, ưu tiên và phân phối tự động đến đúng nhân viên.",
+      "features": [
+        "Hộp thư hợp nhất từ Zalo OA, Facebook, TikTok, Web",
+        "AI phân loại lead: Hot / Warm / Cold tự động",
+        "Phân phối khách theo nhân viên, sản phẩm, vùng miền",
+        "Template reply thông minh theo ngữ cảnh",
+        "Cảnh báo tin nhắn chờ quá 5 phút",
+        "WhatsApp integration (roadmap Q3 2026)"
+      ],
+      "visual": {
+        "title": "Unified Inbox - Hôm nay",
+        "text_items": [
+          "Unified Inbox - Hôm nay",
+          "128 tin nhắn mới",
+          "47",
+          "Zalo OA",
+          "38",
+          "Facebook",
+          "29",
+          "TikTok",
+          "14",
+          "Website",
+          "WhatsApp",
+          "2.4s",
+          "Avg reply",
+          "Nguyễn Thị Lan · Zalo",
+          "Mình muốn đặt áo dài cưới, giá khoảng...",
+          "HOT",
+          "Trần Minh Đức · Facebook",
+          "Shop có ship Hà Nội không ạ? Cần gấp...",
+          "MỚI",
+          "Lê Hoàng Anh · TikTok",
+          "Giá sỉ 100 cái là bao nhiêu ạ?"
+        ]
+      }
+    },
+    {
+      "layer": 2,
+      "tag": "Retention · AI Sales",
+      "name": "AI Sales Assistant",
+      "pitch": "\"AI hiểu khách hàng sâu hơn nhân viên sales giỏi nhất của bạn - và làm việc 24/7.\"",
+      "description": "AI tóm tắt lịch sử khách hàng, gợi ý reply phù hợp, tự động tạo báo giá và lên lịch follow-up. Nhân viên sales tập trung vào chốt đơn, không phải nhập liệu.",
+      "features": [
+        "Tóm tắt profile khách hàng bằng AI trong 1 click",
+        "Gợi ý reply theo ngữ cảnh và lịch sử mua hàng",
+        "Tự động tạo báo giá (auto quotation) từ catalog",
+        "Lên lịch follow-up tự động theo pipeline",
+        "Scoring lead: dự đoán khả năng chốt đơn",
+        "CRM nhẹ tích hợp sẵn, không cần phần mềm thêm"
+      ],
+      "visual": {
+        "title": "AI Sales Assistant",
+        "text_items": [
+          "AI Sales Assistant",
+          "Đang phân tích khách hàng...",
+          "NL",
+          "Nguyễn Thị Lan",
+          "Khách hàng cũ · 3 đơn · 8.4M VNĐ",
+          "Score: 92",
+          "AI nhận xét:",
+          "Khách thường mua vào cuối tháng, ưa thích màu pastel, nhạy cảm về giá. Đề xuất: gửi báo giá kèm ưu đãi loyalty 15%.",
+          "Gợi ý reply của AI:",
+          "\"Dạ chào chị Lan! Shop đang có chương trình ưu đãi khách thân thiết - giảm 15% cho đơn áo dài cưới. Em gửi chị báo giá chi tiết nhé ạ \"",
+          "Gửi ngay",
+          "Sửa"
+        ]
+      }
+    },
+    {
+      "layer": 3,
+      "tag": "Intelligence · Strategy",
+      "name": "AI Business Intelligence",
+      "pitch": "\"Lần đầu tiên SME Việt Nam có dashboard chiến lược như doanh nghiệp lớn - không cần data analyst.\"",
+      "description": "Dashboard AI realtime cho thấy toàn bộ sức khỏe kinh doanh: ai là khách VIP, sản phẩm nào bán chạy theo mùa, campaign nào sinh lời - tất cả hiển thị trực quan, không cần Excel.",
+      "features": [
+        "Customer analytics: RFM, lifetime value, churn risk",
+        "Buying patterns & seasonality insights",
+        "Campaign performance & ROI analytics",
+        "Product performance & inventory insights",
+        "Competitor benchmark (theo ngành)",
+        "AI báo cáo tự động mỗi sáng qua Zalo"
+      ],
+      "visual": {
+        "title": "Business Intelligence Dashboard",
+        "text_items": [
+          "Business Intelligence Dashboard",
+          "Cập nhật realtime",
+          "2.1B",
+          "Doanh thu T5",
+          "18%",
+          "847",
+          "Khách hàng mới",
+          "34%",
+          "67%",
+          "Tỷ lệ quay lại",
+          "12%",
+          "Top khách hàng VIP (RFM)",
+          "1",
+          "Nguyễn Thị Lan",
+          "48.2M",
+          "2",
+          "Công ty ABC",
+          "35.7M",
+          "3",
+          "Trần Minh Đức",
+          "22.1M",
+          "AI Insight hôm nay",
+          "Khách nhóm \"Mẹ trẻ 25-34\" đang tăng 40% trong tháng 5. Đề xuất tăng ngân sách quảng cáo tệp này."
+        ]
+      }
+    },
+    {
+      "layer": 4,
+      "tag": "Upsell · Growth",
+      "name": "AI Marketing Engine",
+      "pitch": "\"Không còn chạy ads bằng cảm tính - AI tự tạo segment, gợi ý content và tối ưu ngân sách cho bạn.\"",
+      "description": "Sau khi có đủ data từ các lớp trên, AI Marketing Engine giúp bạn nhắm đúng người, đúng thời điểm, với đúng thông điệp - tự động từ đầu đến cuối.",
+      "features": [
+        "AI segmentation: tự động phân nhóm khách hàng",
+        "Campaign suggestions dựa trên buying patterns",
+        "AI content generation: caption, script, email",
+        "GEO optimization: nhắm theo khu vực địa lý",
+        "AI Visibility / GEO SEO cho tìm kiếm AI",
+        "A/B test tự động và tối ưu ngân sách realtime"
+      ],
+      "visual": {
+        "title": "AI Marketing Engine",
+        "text_items": [
+          "AI Marketing Engine",
+          "3 campaign đang chạy",
+          "Campaign: Mẹ & Bé T5",
+          "LIVE",
+          "Segment: 2,847 khách",
+          "CTR: 8.4%",
+          "ROI: 320%",
+          "68% ngân sách đã dùng",
+          "AI đề xuất segment mới",
+          "\"Nam 28-45, TP.HCM, quan tâm thời trang công sở\" - 1,234 khách chưa được tiếp cận",
+          "+ Tạo campaign cho segment này"
+        ]
+      }
+    },
+    {
+      "layer": 5,
+      "tag": "Long-term Moat · Billion-dollar Direction",
+      "name": "AI Voice Agent",
+      "pitch": "\"AI Voice nói tiếng Việt - từng giọng vùng miền - thay thế call center, hoạt động 24/7 với chi phí bằng 1/10.\"",
+      "description": "Việt Nam có văn hóa telesales mạnh nhất Đông Nam Á. AI Voice Agent của hah.ai hiểu tiếng Việt đa giọng vùng miền, tích hợp Zalo, và tự động xử lý hàng nghìn cuộc gọi đồng thời.",
+      "features": [
+        "Tiếng Việt tự nhiên, 3 giọng vùng miền (Bắc/Trung/Nam)",
+        "Telesales tự động: chào hàng, tư vấn, chốt đơn",
+        "Tích hợp Zalo Gọi - số điện thoại Việt Nam",
+        "Inbound call: trả lời câu hỏi, xử lý đơn hàng 24/7",
+        "Ghi âm, tóm tắt và phân tích chất lượng cuộc gọi",
+        "ROI rõ ràng: so sánh với chi phí nhân sự call center"
+      ],
+      "visual": {
+        "title": "AI Voice Agent - Đang gọi",
+        "text_items": [
+          "AI Voice Agent - Đang gọi",
+          "LIVE · 00:02:34",
+          "AI Voice \"Nam\"",
+          "đang gọi cho: Trần Văn Bình",
+          "Transcript realtime",
+          "AI:",
+          "\"Dạ anh Bình ơi, em gọi từ shop Thời Trang Mây, anh có tiện nghe máy không ạ?\"",
+          "KH:",
+          "\"Ừ, nói đi em\"",
+          "\"Dạ tuần này shop có sale 30% áo sơ mi công sở...\"",
+          "đang nói...",
+          "847",
+          "Cuộc gọi/ngày",
+          "23%",
+          "Tỷ lệ chuyển đổi",
+          "1/10",
+          "Chi phí vs nhân sự"
+        ]
+      }
+    }
+  ],
+  "architecture": {
+    "title": "5 Lớp · 1 Hệ sinh thái AI Operating Infrastructure",
+    "description": "Mỗi lớp độc lập nhưng cộng hưởng - data từ lớp dưới làm mạnh thêm AI ở lớp trên.",
+    "layers": [
+      {
+        "title": "AI Voice Agent",
+        "description": "Telesales AI · Call Center tự động · Tiếng Việt đa giọng vùng miền",
+        "tags": [
+          "Tiếng Việt",
+          "Zalo Gọi",
+          "Inbound + Outbound",
+          "Long-term Moat"
+        ],
+        "moat": "Billion-dollar"
+      },
+      {
+        "title": "AI Marketing Engine",
+        "description": "Segmentation · AI Content · GEO Optimization · Campaign Auto",
+        "tags": [
+          "Upsell Layer",
+          "A/B Testing",
+          "AI Visibility"
+        ]
+      },
+      {
+        "title": "Business Intelligence",
+        "description": "Customer Analytics · Buying Patterns · Campaign ROI · AI Insights",
+        "tags": [
+          "Cực mạnh với SME VN",
+          "RFM Analysis",
+          "Daily AI Report"
+        ]
+      },
+      {
+        "title": "AI Sales Assistant",
+        "description": "Summarize · Classify · Suggest Reply · Auto Quotation · Follow-up",
+        "tags": [
+          "Retention Layer",
+          "Lead Scoring",
+          "Pipeline CRM"
+        ]
+      },
+      {
+        "title": "AI Omni-channel Inbox",
+        "description": "Zalo · Facebook · TikTok · Website · WhatsApp",
+        "tags": [
+          "Wedge",
+          "Unified Inbox",
+          "Auto Classification"
+        ]
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "value": " ",
+      "label": "SME đang sử dụng",
+      "subtext": "Trên toàn quốc"
+    },
+    {
+      "value": "3x",
+      "label": "Tăng tỷ lệ chốt đơn",
+      "subtext": "Trung bình sau 30 ngày"
+    },
+    {
+      "value": "70%",
+      "label": "Giảm thời gian xử lý",
+      "subtext": "Inbox + sales admin"
+    },
+    {
+      "value": "1/10",
+      "label": "Chi phí vs call center",
+      "subtext": "Với AI Voice Agent"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "\"Trước kia mình phải dùng 3 app khác nhau cho Zalo, Facebook và website. Giờ tất cả trong một chỗ, AI phân loại khách giúp mình - tỷ lệ chốt đơn tăng từ 28% lên 71% sau 2 tháng.\"",
+      "author": "Minh Linh",
+      "business": "Shop thời trang online · Hà Nội"
+    },
+    {
+      "quote": "\"Dashboard BI thật sự là thứ mình tìm kiếm bao năm nay. Lần đầu tiên mình biết khách hàng nào mang lại 80% doanh thu, và sản phẩm nào nên đẩy mạnh theo mùa. Cực kỳ có giá trị.\"",
+      "author": "Trọng Hiếu",
+    }
+  ],
+  "pricing": [
+    {
+      "plan": "Starter",
+      "price": "2.9M /tháng",
+      "description": "Dành cho shop nhỏ mới bắt đầu số hoá bán hàng.",
+      "features": [
+        "AI Omni Inbox (Layer 1)",
+        "3 kênh: Zalo + Facebook + Web",
+        "2 nhân viên sales",
+        "500 hội thoại/tháng",
+        "AI phân loại lead cơ bản",
+        "Báo cáo hàng tuần"
+      ],
+      "is_featured": false
+    },
+    {
+      "plan": "Growth",
+      "price": "7.9M /tháng",
+      "description": "Dành cho SME muốn tăng trưởng mạnh với AI đầy đủ.",
+      "features": [
+        "Layer 1 + 2 + 3 đầy đủ",
+        "5 kênh: Zalo, FB, TikTok, Web, Email",
+        "10 nhân viên sales",
+        "Không giới hạn hội thoại",
+        "AI Sales Assistant đầy đủ",
+        "BI Dashboard + AI Insights",
+        "Báo cáo AI hàng ngày qua Zalo",
+        "Onboarding 1-1 miễn phí"
+      ],
+      "is_featured": true
+    },
+    {
+      "plan": "Enterprise",
+      "price": "Tuỳ chỉnh",
+      "description": "Dành cho doanh nghiệp cần AI Voice và tích hợp nâng cao.",
+      "features": [
+        "Tất cả 5 Layer đầy đủ",
+        "AI Voice Agent (tiếng Việt)",
+        "Không giới hạn nhân viên",
+        "Tích hợp ERP, phần mềm nội bộ",
+        "Dedicated Customer Success",
+        "SLA 99.9% uptime",
+        "Training AI theo nghiệp vụ riêng",
+        "On-premise deployment"
+      ],
+      "is_featured": false
+    }
+  ],
+  "faq": [
+    {
+      "question": "hah.ai khác gì so với HubSpot, Salesforce hay các CRM khác? ▼",
+      "answer": "HubSpot và Salesforce được thiết kế cho thị trường phương Tây, không tích hợp Zalo, không hỗ trợ tiếng Việt đúng nghĩa và chi phí rất cao. hah.ai được xây dựng từ đầu cho SME Việt Nam: tích hợp Zalo OA, tiếng Việt tự nhiên, workflow phù hợp cách bán hàng của người Việt, và mức giá SME có thể chịu được."
+    },
+    {
+      "question": "AI Voice Agent có thật sự nói tiếng Việt tự nhiên không? ▼",
+      "answer": "Có. AI Voice Agent của hah.ai được huấn luyện trên hàng triệu giờ audio tiếng Việt, hỗ trợ 3 giọng vùng miền (Bắc, Trung, Nam). Trong các bài test thực tế, hơn 60% khách hàng không nhận ra họ đang nói chuyện với AI. Bạn có thể nghe demo trực tiếp trên trang này."
+    },
+    {
+      "question": "Tích hợp Zalo OA có phức tạp không? Mất bao lâu để setup? ▼",
+      "answer": "Tích hợp Zalo OA chỉ mất khoảng 15 phút với hướng dẫn từng bước của chúng tôi. Đội onboarding sẽ hỗ trợ bạn trong buổi setup 1-1 miễn phí. Toàn bộ quá trình từ đăng ký đến vận hành đầy đủ thường mất 1-2 ngày làm việc."
+    },
+    {
+      "question": "Dữ liệu khách hàng của tôi có được bảo mật không? ▼",
+      "answer": "Bảo mật là ưu tiên số 1. Toàn bộ dữ liệu được mã hoá end-to-end, lưu trữ trên server tại Việt Nam, tuân thủ Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân. Chúng tôi không chia sẻ dữ liệu của bạn với bất kỳ bên thứ ba nào. Gói Enterprise hỗ trợ on-premise deployment."
+    },
+    {
+      "question": "Tôi có thể dùng thử trước khi trả tiền không? ▼",
+      "answer": "Có, chúng tôi cung cấp 14 ngày dùng thử miễn phí với đầy đủ tính năng của gói Growth. Không cần thẻ tín dụng. Sau 14 ngày, bạn có thể chọn gói phù hợp hoặc huỷ mà không tốn bất kỳ chi phí nào."
+    }
+  ],
+  "cta": {
+    "title": "Sẵn sàng đưa doanh nghiệp của bạn lên tầm mới?",
+    "description": "Tham gia cùng các SME Việt Nam đang dùng AI để bán hàng tốt hơn, giữ khách lâu hơn và tăng trưởng nhanh hơn.",
+    "actions": [
+      {
+        "label": "Dùng thử miễn phí 14 ngày",
+        "href": "#"
+      },
+      {
+        "label": "Đặt lịch demo 1-1",
+        "href": "#"
+      }
+    ],
+    "note": "Không cần thẻ tín dụng · Setup trong 15 phút · Huỷ bất kỳ lúc nào"
+  },
+  "footer": {
+    "description": "AI Operating Infrastructure cho SME Việt Nam. Bán hàng thông minh hơn, giữ khách tốt hơn, quyết định nhanh hơn.",
+    "columns": [
+      {
+        "title": "Sản phẩm",
+        "links": [
+          {
+            "label": "AI Omni Inbox",
+            "href": "#"
+          },
+          {
+            "label": "AI Sales Assistant",
+            "href": "#"
+          },
+          {
+            "label": "BI Dashboard",
+            "href": "#"
+          },
+          {
+            "label": "AI Marketing",
+            "href": "#"
+          },
+          {
+            "label": "AI Voice Agent",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "Tích hợp",
+        "links": [
+          {
+            "label": "Zalo OA",
+            "href": "#"
+          },
+          {
+            "label": "Facebook",
+            "href": "#"
+          },
+          {
+            "label": "TikTok Shop",
+            "href": "#"
+          },
+          {
+            "label": "Shopee / Lazada",
+            "href": "#"
+          },
+          {
+            "label": "Xem tất cả",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "Công ty",
+        "links": [
+          {
+            "label": "Về chúng tôi",
+            "href": "#"
+          },
+          {
+            "label": "Blog & Case Study",
+            "href": "#"
+          },
+          {
+            "label": "Tuyển dụng",
+            "href": "#"
+          },
+          {
+            "label": "Liên hệ",
+            "href": "#"
+          },
+          {
+            "label": "Đối tác",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "Hỗ trợ",
+        "links": [
+          {
+            "label": "Tài liệu hướng dẫn",
+            "href": "#"
+          },
+          {
+            "label": "Video tutorials",
+            "href": "#"
+          },
+          {
+            "label": "Community Zalo",
+            "href": "#"
+          },
+          {
+            "label": "Liên hệ support",
+            "href": "#"
+          },
+          {
+            "label": "Status page",
+            "href": "#"
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 hah.ai. All rights reserved. Made with in Việt Nam.",
+    "legal_links": [
+      "Điều khoản sử dụng",
+      "Chính sách bảo mật",
+      "Cookie Policy"
+    ]
+  }
+}
